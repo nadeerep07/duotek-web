@@ -1,3 +1,0 @@
-source_commit=2cc2c44c532f6c00f333f98b185e4c4c4616dbbd
-workflow_run=49520667764
-workflow_run_url=https://github.com/nadeerep07/duotek-web/actions/runs/49520667764
